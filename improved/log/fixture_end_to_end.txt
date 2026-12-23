@@ -1,0 +1,18 @@
+MADE-UP FILES. This only shows that the scripts run one after the other. Not a result.
+                                               step firms
+                           firms in the survey file  6007
+ in a division that Table 9 does not name (dropped)     1
+                     missing or not usable: lnSALES     1
+                          missing or not usable: AI     2
+                       missing or not usable: lnEMP     0
+                       missing or not usable: lnCAP     1
+                       missing or not usable: lnMAT     0
+                       missing or not usable: lnAGE     0
+                       missing or not usable: RDCON     0
+                     missing or not usable: TECHIMP     0
+                      missing or not usable: RESIST     0
+                    missing or not usable: PASTINNO     1
+                    missing or not usable: industry     1
+                                with every variable  6001
+                       after the outlier rule: none  6001
+Tables 2, 3 and 10 written to out/fixture 

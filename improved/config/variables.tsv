@@ -1,0 +1,22 @@
+role	file	column	meaning	article or questionnaire
+id	firms	id	firm identifier	
+nace2	firms	nace2	two-digit division of NACE Rev. 2, as a number	Table 9
+sales	firms	sales_2018	turnover in 2018, thousand euros	Table 1; question 1.5
+emp	firms	employees_2018	employees, average of 2018; Table 1 says full-time employees, the question asks for all employed persons and, apart, for part-time ones	Table 1; question 1.3
+mat	firms	inputs_2018	material, energy, services and other inputs in 2018, thousand euros	Table 1; question 13.1
+cap	firms	fixed_assets_start_2018	tangible fixed assets at the start of 2018, thousand euros	Table 1; question 13.4
+founded	firms	year_founded	year the firm started business	Table 1; not in the 2019 questionnaire
+rd	firms	rd_continuous	1 research and development in-house, continuously, 2016 to 2018, 0 otherwise	Table 1; question 5.1
+tech_improved	firms	tech_improved	1 acquired improved technology 2016 to 2018, 0 otherwise	Table 1; question 12.1, second line
+tech_new	firms	tech_new	1 acquired entirely new technology 2016 to 2018, 0 otherwise	Table 1; question 12.1, third line
+resist_notstarted	firms	resist_notstarted	1 activity not started because of internal opposition, 0 otherwise	Table 1; question 8.2
+resist_stopped	firms	resist_stopped	1 activity stopped because of internal opposition, 0 otherwise	Table 1; question 8.2
+resist_delayed	firms	resist_delayed	1 activity delayed because of internal opposition, 0 otherwise	Table 1; question 8.2
+ai_filter	firms	ai_use	1 uses AI methods, 0 does not	Figure 1; question 12.4
+ai_cell	firms	ai_m{m}_a{a}	1 method m (1 to 4, and 5 for Others) used in area a (1 to 5), 0 or empty otherwise	Figure 1; question 12.4
+ai_year	firms	ai_first_year	year of the first use of AI	Figure 1; question 12.6
+p_id	panel	id	firm identifier	
+p_year	panel	year	year the figures refer to, 2011 to 2017	Section 4.4
+p_inno	panel	innovation_spending	total spending on research, development and innovation, thousand euros	Table 1
+p_emp	panel	employees	employees in that year	Table 1
+p_soft	panel	software_spending	spending on software and databases, thousand euros	Table 1

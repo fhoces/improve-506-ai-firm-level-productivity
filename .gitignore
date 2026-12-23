@@ -1,0 +1,6 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/
+# made-up survey files and what is computed from them; made by improved/run_all.sh
+improved/out/fixture/

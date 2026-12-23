@@ -1,0 +1,30 @@
+test	value	result
+built variables equal the values used to make the files (10 variables)	largest difference 0.0e+00	passed
+software variable and missing dummy equal the values used	8.9e-16	passed
+of the seven problem firms only the one that ticked 'Others' alone stays, as a non-user	kept: 5	passed
+no other firm is lost	40001	passed
+AI_IND counted by hand in three industries	6, 36, 111	passed
+the switch that leaves the firm out of its industry count	0.0e+00	passed
+software per employee changes the 2017 variable only, by the log of the employees of 2017	1.8e-15	passed
+switches move the problem firms as named	5,6,7	passed
+all seven columns run under every option of every switch	33 options	passed
+2SLS (column 4): all nine set coefficients within 3.5 standard errors	largest distance 2.18 standard errors	passed
+OLS misses the AI coefficient when AI use is not random, as it should	74 standard errors away	passed
+2SLS with the 2017 software variable (column 5)	largest distance 1.42 standard errors	passed
+OLS (column 2) when AI use is random given the controls	largest distance 1.92 standard errors	passed
+2SLS with balancing (column 6), AI use random given the controls	largest distance 1.41 standard errors	passed
+the setting for the scale of the balancing weights reaches the estimate	the two scales give two estimates	passed
+the tables keep enough decimals for the numbers Table 3 prints with four	5e-04 and 5e-04	passed
+fixest: 2SLS coefficients and robust errors	3.0e-12 and 2.8e-13	passed
+fixest: weighted 2SLS coefficients and robust errors	3.0e-13 and 7.3e-16	passed
+lm and sandwich: OLS coefficients, robust errors, R-squared	3.6e-12, 6.6e-14, 2.2e-16	passed
+lmtest: first-stage F and its degrees of freedom	680.0350 and 680.0350, 3 and 39973	passed
+mean, standard deviation and skewness of eight controls equal in both groups after balancing	largest gap 5.4e-13	passed
+industry shares equal after balancing	2.8e-15	passed
+balancing weights against a general optimizer	1.1e-06	passed
+balancing weights add to the number of AI users	4106.000000 and 4106	passed
+after balancing, the controls do not predict AI use	1.5e-13	passed
+relation between the OLS and 2SLS coefficients of the controls	8.0e-12	passed
+95 percent interval of the AI coefficient covers the set value (firm left out of its industry count)	95.0 percent of 200 draws	passed
+Hansen's J rejects valid instruments about 5 percent of the time	6.5 percent of 200 draws	passed
+Hansen's J rejects an invalid instrument	100 percent of 40 draws	passed

@@ -1,0 +1,27 @@
+choice	default	other options	stated in the article?	reason	where it is set
+ai_only_others	zero	zero | drop | user	not stated	Table 1: AI is 1 for the methods and areas counted, 0 otherwise; the smallest AIint of a user is 0.05, so every user has one of the four named methods	config/switches.tsv
+ai_yes_no_cell	drop	drop | zero | user	not stated	a yes with an empty table is an incomplete answer	config/switches.tsv
+ai_ind_last_year	2017	2017 | 2018	stated two ways	Table 1 says 2011 and 2017, Section 4.4 says 2011 to 2018; Table 1 is the definition of the variable	config/switches.tsv
+ai_ind_firms	respondents	respondents | sample	not stated	"number of German firms having introduced AI" (Table 1); all firms that answered the survey	config/switches.tsv
+ai_ind_own	counted	counted | left_out	not stated	Table 1 defines a plain count of firms, and its largest value is 58 for users and non-users alike, as a plain count gives; left_out takes the firm's own start out of its industry count	config/switches.tsv
+pastinno_ratio	yearly	yearly | firm	not stated	yearly: mean over the years observed of spending / employees of that year; firm: mean spending / employees of 2018	config/switches.tsv
+pastinno_missing	drop	drop | zero	not stated	"After removing observations with missing values" (Section 4.5)	config/switches.tsv
+soft_unit	total	total | per_employee	stated two ways	Table 1 defines both software variables as million euros; Section 4.3 calls the 2017 one (lnPASTSOFT) an expense per employee; per_employee changes that one only	config/switches.tsv
+soft_zero	missing	missing | drop	not stated	a zero has no logarithm; treated like a missing value (set to 0, with the dummy)	config/switches.tsv
+software_labels	table2	table2 | swapped	stated two ways	table2: columns 2, 4, 6 use lnAVGSOFT and 3, 5, 7 use lnPASTSOFT, as Table 2 and the text of page 196 have it; the labels of Table 4 are the other way round	config/switches.tsv
+division_18	7	7 | 12	stated two ways	Table 9 names "printing and reproduction of recorded media" in group 7 and again in group 12	config/switches.tsv
+outlier_rule	none	none | table1_range	not stated	Section 4.5 names outliers and gives no rule; table1_range drops firms outside the minimum and maximum of Table 1	config/switches.tsv
+robust	HC1	HC1 | HC0	not stated	"Robust standard errors"; the degrees of freedom printed under Tables 4, 5, 7 and 10 are N minus k	config/switches.tsv
+balance_moments	3	1 | 2 | 3	stated	Section 3: mean, standard deviation, skewness	config/switches.tsv
+balance_scale	treated	treated | controls	not stated	treated: the weights of the non-users add to the number of AI users; controls: to the number of non-users	config/switches.tsv
+divisions that Table 9 does not name (2, 75, 88, 92 to 94, 97 to 99)	dropped, counted in the log		not stated	no group to put them in	config/industry_groups.tsv
+"other professional, scientific and technical activities" and "administrative and support service activities"	divisions 74, and 77 to 82		read from the group name	official names of NACE Rev. 2	config/industry_groups.tsv
+zero sales, capital or inputs	dropped		not stated	no logarithm exists	code/01_build_sample.R
+AI user with no year of first use	not counted in AI_IND		not stated	the year is unknown	code/01_build_sample.R
+first-stage F	three instruments, robust covariance		Table 2 prints F(5, 5816), Table 4 prints F(3, 5823)	three instruments are named	code/functions.R
+Hansen's J	two-step efficient GMM, weighting matrix from the 2SLS residuals		not stated	the usual statistic of that name	code/functions.R
+controls that are balanced	every control of the column, software, its dummy and the industries included		stated (Section 3)	the article balances on every covariate of the main regression (page 192)	code/02_table2.R
+survey weights	none		not mentioned		code/02_table2.R
+firm age	2018 minus the year the firm started business; a firm started in 2018 has no logarithm and is dropped	another reference year	not stated	all money variables refer to 2018	code/01_build_sample.R
+part-time employees	not treated: the number the data holder maps to emp is used as it is	count them in part	Table 1 says full-time employees; the survey asks for all employed persons and, apart, for part-time ones	the article gives no conversion	config/variables.tsv
+a named method ticked beside a blank or negative first answer	an AI user	missing	not stated	Table 1 defines AI by the methods and areas	code/01_build_sample.R

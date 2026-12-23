@@ -1,0 +1,37 @@
+id	what	value	target	verdict
+A1	Table 9, sum of non-users over 17 groups	5442	5442	agrees
+A2	Table 9, sum of AI users over 17 groups	409	409	agrees
+A3	Table 9, sum of all firms over 17 groups	5852	5851	the printed numbers do not agree
+A4	Table 9, rows where non-users + users = all	16 of 17; group 1: 233 + 5 against 239	17	the printed numbers do not agree
+A5n	Table 9, percentages recomputed (0.01 allowed for rounding), nonusers	17 of 17	17	agrees
+A5u	Table 9, percentages recomputed (0.01 allowed for rounding), users	17 of 17	17	agrees
+A5a	Table 9, percentages recomputed (0.01 allowed for rounding), all	17 of 17	17	agrees
+B1	Table 5 (no controls): N - k, k = 7	5562	5562	agrees
+B2	Table 10, column 3 (no controls): N - k, k = 7	5844	5844	agrees
+B3	Table 10, column 5 (+3 controls, 16 industry dummies): N - k, k = 26	5825	5825	agrees
+B4	Table 7 (value added: two inputs, +3 controls, 16 dummies): N - k, k = 25	5668	5668	agrees
+B5	Table 4 (+3 controls, 16 dummies, software, D(MISSING)): N - k, k = 28	5823	5823	agrees
+B6	Table 2 (same regressors as Table 4): N - k, k = 28	5823	5816	the printed numbers do not agree
+B7	instruments named, against the first number of F(,) under Table 2, Table 10 (unweighted), then Tables 4, 5, 7 and Table 10 (weighted)	3	5, 5, then 3, 3, 3, 3	the printed numbers do not agree
+C1RDCON0	Table 1, sd of the dummy from its mean, RDCON non-users	[0.3935, 0.3943]	0.394	agrees
+C1RDCON1	Table 1, sd of the dummy from its mean, RDCON users	[0.5006, 0.5006]	0.500	agrees
+C1TECHIMP0	Table 1, sd of the dummy from its mean, TECHIMP non-users	[0.4925, 0.4927]	0.493	agrees
+C1TECHIMP1	Table 1, sd of the dummy from its mean, TECHIMP users	[0.4164, 0.4171]	0.416	agrees
+C1RESIST0	Table 1, sd of the dummy from its mean, RESIST non-users	[0.3546, 0.3556]	0.355	agrees
+C1RESIST1	Table 1, sd of the dummy from its mean, RESIST users	[0.4355, 0.4361]	0.435	agrees
+C2	mean sales of all firms, million EUR, from Table 1	39.2	about 40	agrees
+C3	29 to 33 percent of mean sales, million EUR (columns 6 and 7 as shares)	11.7 to 13	roughly 12	agrees
+C4	largest AI_IND (one two-digit industry) against AI users in the largest Table 9 group	58	at most 68	agrees
+D2	table2 stars agree with coefficient / standard error	58 of 58	58	agrees
+D3	table3 stars agree with coefficient / standard error	39 of 40; RESIST c3: 0.079*** (0.032)	40	the printed numbers do not agree
+D4	table4 stars agree with coefficient / standard error	36 of 36	36	agrees
+E1lnEMP	implied coefficient of lnEMP in AI on controls: columns 2 and 4, then 3 and 5	[0.0230, 0.0247]	[0.0231, 0.0249]	agrees
+E1lnCAP	implied coefficient of lnCAP in AI on controls: columns 2 and 4, then 3 and 5	[-0.0017, 0.0000]	[-0.0018, 0.0000]	agrees
+E1lnMAT	implied coefficient of lnMAT in AI on controls: columns 2 and 4, then 3 and 5	[-0.0060, -0.0043]	[-0.0053, -0.0036]	agrees
+E1lnAGE	implied coefficient of lnAGE in AI on controls: columns 2 and 4, then 3 and 5	[-0.0128, -0.0111]	[-0.0134, -0.0116]	agrees
+E1RDCON	implied coefficient of RDCON in AI on controls: columns 2 and 4, then 3 and 5	[0.0851, 0.0870]	[0.0862, 0.0882]	agrees
+E1TECHIMP	implied coefficient of TECHIMP in AI on controls: columns 2 and 4, then 3 and 5	[0.0272, 0.0290]	[0.0267, 0.0285]	agrees
+F1	Table 2 column 1 equals Table 10 column 1 (four coefficients, errors, R2)	same	same	agrees
+F2c2	software row of Table 2 column 2 and of Table 4 column 1, whose other controls agree to 0.001 (TRUE); D(MISSING) -0.163*** and -0.162***	lnAVGSOFT	lnPASTSOFT	the printed numbers do not agree
+F2c3	software row of Table 2 column 3 and of Table 4 column 2, whose other controls agree to 0.001 (TRUE); D(MISSING) -0.189*** and -0.189***	lnPASTSOFT	lnAVGSOFT	the printed numbers do not agree
+F3	Table 10, the row under TECHIMP, where standard errors stand, against the AI coefficients of the same columns	0.060** 1.356*** 0.376**	standard errors	the same numbers, stars included

@@ -1,0 +1,16 @@
+switch	value	options	stated in the article?	reason for the default
+ai_only_others	zero	zero | drop | user	not stated	Table 1: AI is 1 for the methods and areas counted, 0 otherwise; the smallest AIint of a user is 0.05, so every user has one of the four named methods
+ai_yes_no_cell	drop	drop | zero | user	not stated	a yes with an empty table is an incomplete answer
+ai_ind_last_year	2017	2017 | 2018	stated two ways	Table 1 says 2011 and 2017, Section 4.4 says 2011 to 2018; Table 1 is the definition of the variable
+ai_ind_firms	respondents	respondents | sample	not stated	"number of German firms having introduced AI" (Table 1); all firms that answered the survey
+ai_ind_own	counted	counted | left_out	not stated	Table 1 defines a plain count of firms, and its largest value is 58 for users and non-users alike, as a plain count gives; left_out takes the firm's own start out of its industry count
+pastinno_ratio	yearly	yearly | firm	not stated	yearly: mean over the years observed of spending / employees of that year; firm: mean spending / employees of 2018
+pastinno_missing	drop	drop | zero	not stated	"After removing observations with missing values" (Section 4.5)
+soft_unit	total	total | per_employee	stated two ways	Table 1 defines both software variables as million euros; Section 4.3 calls the 2017 one (lnPASTSOFT) an expense per employee; per_employee changes that one only
+soft_zero	missing	missing | drop	not stated	a zero has no logarithm; treated like a missing value (set to 0, with the dummy)
+software_labels	table2	table2 | swapped	stated two ways	table2: columns 2, 4, 6 use lnAVGSOFT and 3, 5, 7 use lnPASTSOFT, as Table 2 and the text of page 196 have it; the labels of Table 4 are the other way round
+division_18	7	7 | 12	stated two ways	Table 9 names "printing and reproduction of recorded media" in group 7 and again in group 12
+outlier_rule	none	none | table1_range	not stated	Section 4.5 names outliers and gives no rule; table1_range drops firms outside the minimum and maximum of Table 1
+robust	HC1	HC1 | HC0	not stated	"Robust standard errors"; the degrees of freedom printed under Tables 4, 5, 7 and 10 are N minus k
+balance_moments	3	1 | 2 | 3	stated	Section 3: mean, standard deviation, skewness
+balance_scale	treated	treated | controls	not stated	treated: the weights of the non-users add to the number of AI users; controls: to the number of non-users

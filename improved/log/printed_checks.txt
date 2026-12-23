@@ -1,0 +1,40 @@
+
+                          agrees the printed numbers do not agree the same numbers, stars included 
+                              28                                7                                1 
+ id         value                                  target                verdict                         
+ A1         5442                                   5442                  agrees                          
+ A2         409                                    409                   agrees                          
+ A3         5852                                   5851                  the printed numbers do not agree
+ A4         16 of 17; group 1: 233 + 5 against 239 17                    the printed numbers do not agree
+ A5n        17 of 17                               17                    agrees                          
+ A5u        17 of 17                               17                    agrees                          
+ A5a        17 of 17                               17                    agrees                          
+ B1         5562                                   5562                  agrees                          
+ B2         5844                                   5844                  agrees                          
+ B3         5825                                   5825                  agrees                          
+ B4         5668                                   5668                  agrees                          
+ B5         5823                                   5823                  agrees                          
+ B6         5823                                   5816                  the printed numbers do not agree
+ B7         3                                      5, 5, then 3, 3, 3, 3 the printed numbers do not agree
+ C1RDCON0   [0.3935, 0.3943]                       0.394                 agrees                          
+ C1RDCON1   [0.5006, 0.5006]                       0.500                 agrees                          
+ C1TECHIMP0 [0.4925, 0.4927]                       0.493                 agrees                          
+ C1TECHIMP1 [0.4164, 0.4171]                       0.416                 agrees                          
+ C1RESIST0  [0.3546, 0.3556]                       0.355                 agrees                          
+ C1RESIST1  [0.4355, 0.4361]                       0.435                 agrees                          
+ C2         39.2                                   about 40              agrees                          
+ C3         11.7 to 13                             roughly 12            agrees                          
+ C4         58                                     at most 68            agrees                          
+ D2         58 of 58                               58                    agrees                          
+ D3         39 of 40; RESIST c3: 0.079*** (0.032)  40                    the printed numbers do not agree
+ D4         36 of 36                               36                    agrees                          
+ E1lnEMP    [0.0230, 0.0247]                       [0.0231, 0.0249]      agrees                          
+ E1lnCAP    [-0.0017, 0.0000]                      [-0.0018, 0.0000]     agrees                          
+ E1lnMAT    [-0.0060, -0.0043]                     [-0.0053, -0.0036]    agrees                          
+ E1lnAGE    [-0.0128, -0.0111]                     [-0.0134, -0.0116]    agrees                          
+ E1RDCON    [0.0851, 0.0870]                       [0.0862, 0.0882]      agrees                          
+ E1TECHIMP  [0.0272, 0.0290]                       [0.0267, 0.0285]      agrees                          
+ F1         same                                   same                  agrees                          
+ F2c2       lnAVGSOFT                              lnPASTSOFT            the printed numbers do not agree
+ F2c3       lnPASTSOFT                             lnAVGSOFT             the printed numbers do not agree
+ F3         0.060** 1.356*** 0.376**               standard errors       the same numbers, stars included

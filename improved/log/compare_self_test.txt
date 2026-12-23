@@ -1,0 +1,12 @@
+SELF TEST of the comparison script: the printed tables against themselves. Not a result.
+table2: 129 of 129 printed cells agree
+  c1: 0.139*** against 0.139*** printed, agrees
+  c2: 0.057* against 0.057* printed, agrees
+  c3: 0.055* against 0.055* printed, agrees
+  c4: 1.231*** against 1.231*** printed, agrees
+  c5: 1.179*** against 1.179*** printed, agrees
+  c6: 0.299* against 0.299* printed, agrees
+  c7: 0.332** against 0.332** printed, agrees
+
+table3: 80 of 80 printed cells agree
+table10: 68 of 68 printed cells agree
