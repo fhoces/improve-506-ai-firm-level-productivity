@@ -5,8 +5,8 @@
 | Study | Artificial intelligence and firm-level productivity |
 | Authors | Dirk Czarnitzki, Gastón P. Fernández and Christian Rammer, 2023 |
 | Version used | Journal of Economic Behavior and Organization 211, pages 188 to 205, https://doi.org/10.1016/j.jebo.2023.05.008 (open access, copy read at https://www.ecoom.be/downloads/publications/595). Page numbers are the printed ones |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code now exists, and the data are not public; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code now exists, and the data are not public; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and Claude Opus 5.6 (update of the plan, code, report), under the census project's improvement protocol. Checked by a second agent, also Claude Opus 5.6 |
 | Cost | 5.93 dollars at API list prices: 3.72 for the searches, the code and its checks and 2.21 for the second check and this repository |
